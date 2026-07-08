@@ -1,0 +1,6 @@
+{
+  "name": "DESTROYERS FOOTBALL TOURNAMENT",
+  "description": "Dynamic stats board, player profile rankings, points system calculations, and coordinator terminal for the DESTROYERS FOOTBALL TOURNAMENT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
